@@ -1,0 +1,18 @@
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Python
+- MySQL
+## Modules
+1. Student Registration
+2. Attendance Management
+3. Examination Management
+4. User Login
+## Branching Strategy
+- main: Stable project code
+- feature-login: Login module
+- feature-dashboard: Dashboard module
+- feature-api: API development
+## Project Status
+Initial project setup completed.
